@@ -69,7 +69,14 @@ export default function Reveal({
 
     observer.observe(node);
 
+    // Failsafe so content never stays stuck hidden if observer does not fire
+    const fallbackTimer = setTimeout(() => {
+      setIsVisible(true);
+      observer.disconnect();
+    }, 3000);
+
     return () => {
+      clearTimeout(fallbackTimer);
       observer.disconnect();
     };
   }, []);

@@ -17,37 +17,37 @@ export const OUTCOMES_DATA: OutcomeItem[] = [
     id: 'brand-visibility',
     title: 'Brand visibility',
     pills: ['Reach', 'Exposure', 'Recall'],
-    image: '/images/outcomes/brand-visibility.webp',
+    image: '/card-icon/brand-visibility.jpg',
   },
   {
     id: 'audience-engagement',
     title: 'Audience engagement',
     pills: ['Clicks', 'Engagement', 'Enquiries'],
-    image: '/images/outcomes/audience-engagement.webp',
+    image: '/card-icon/audience-engagement.png',
   },
   {
     id: 'business-growth',
     title: 'Business growth',
     pills: ['Leads', 'Sales', 'Revenue'],
-    image: '/images/outcomes/business-growth.webp',
+    image: '/card-icon/business-growth.png',
   },
   {
     id: 'market-presence',
     title: 'Market presence',
     pills: ['Territories', 'Platforms', 'Audiences'],
-    image: '/images/outcomes/market-presence.webp',
+    image: '/card-icon/market-presence.png',
   },
   {
     id: 'customer-acquisition',
     title: 'Customer acquisition',
     pills: ['Discovery', 'Conversion', 'Retention'],
-    image: '/images/outcomes/customer-acquisition.webp',
+    image: '/card-icon/customer-acquisition.png',
   },
   {
     id: 'brand-credibility',
     title: 'Brand credibility',
     pills: ['Authority', 'Recognition', 'Trust'],
-    image: '/images/outcomes/brand-credibility.webp',
+    image: '/card-icon/brand-credibility.png',
   },
 ];
 

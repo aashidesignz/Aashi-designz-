@@ -166,7 +166,7 @@ export const BRANDING_INTRO_DATA: BrandingIntroData = {
 export const BRANDING_WORK_SLIDES: BrandingWorkSlide[] = [
   {
     id: 'work-kochhars',
-    board: '/images/branding/work/board-1.webp',
+    board: '/images/branding/work/board-1.jpeg',
     thumb: '/images/branding/work/thumb-1.webp',
     alt: "Kochhar's media planners brand identity system — red logo mark, color palette, typography guidelines, branded cap mockup, outdoor signage, and multi-device website display",
     title: "Kochhar's",
@@ -174,7 +174,7 @@ export const BRANDING_WORK_SLIDES: BrandingWorkSlide[] = [
   },
   {
     id: 'work-visible',
-    board: '/images/branding/work/board-2.webp',
+    board: '/images/branding/work/board-2.jpeg',
     thumb: '/images/branding/work/thumb-2.webp',
     alt: ".visible brand identity system — warm gradient palette, wordmark grid specs, custom V icon with sphere, mobile app mockup, tote bag, and outdoor billboard campaign",
     title: ".visible",
@@ -182,7 +182,7 @@ export const BRANDING_WORK_SLIDES: BrandingWorkSlide[] = [
   },
   {
     id: 'work-synctrip',
-    board: '/images/branding/work/board-3.webp',
+    board: '/images/branding/work/board-3.jpeg',
     thumb: '/images/branding/work/thumb-3.webp',
     alt: "Synctrip travel brand identity — interlocking location pin logo, cyan and navy palette, enamel badges, wordmark grid specs, branded cap, and travel photography",
     title: "Synctrip",

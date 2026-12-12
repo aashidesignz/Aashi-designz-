@@ -20,9 +20,9 @@ const TRANSITION_DURATION_MS = 400;
 const DRAG_THRESHOLD = 6;
 
 const THUMB_SRC_BY_ID: Readonly<Record<string, string>> = {
-  'work-kochhars': '/images/branding/work/work-carousel-01.jpg',
-  'work-visible': '/images/branding/work/work-carousel-02.jpg',
-  'work-synctrip': '/images/branding/work/work-carousel-03.jpg',
+  'work-kochhars': '/images/branding/work/thumb-1.webp',
+  'work-visible': '/images/branding/work/thumb-2.webp',
+  'work-synctrip': '/images/branding/work/thumb-3.webp',
 };
 
 const BOARD_SRC_BY_ID: Readonly<Record<string, string>> = {

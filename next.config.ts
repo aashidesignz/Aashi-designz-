@@ -24,6 +24,11 @@ const nextConfig: NextConfig = {
       { source: '/folder-content/:path*', headers: cacheHeaders },
       { source: '/edits/:path*', headers: cacheHeaders },
       { source: '/services/:path*', headers: cacheHeaders },
+      { source: '/casestudy/:path*', headers: cacheHeaders },
+      { source: '/case-studies/:path*', headers: cacheHeaders },
+      { source: '/Judge%20by%20clients/:path*', headers: cacheHeaders },
+      { source: '/card-icon/:path*', headers: cacheHeaders },
+      { source: '/Laptop/:path*', headers: cacheHeaders },
     ];
   },
   async rewrites() {

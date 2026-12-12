@@ -169,6 +169,7 @@ export default function ServiceHero({
                       alt={trusted.alt || 'Trusted brands'}
                       width={94}
                       height={42}
+                      sizes="94px"
                       className="service-trusted-img edits-trusted-img"
                     />
                   </div>
